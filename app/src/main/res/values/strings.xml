@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">homeWork_6</string>
+    <string name="enter_number">Add number</string>
+    <string name="convert">Convert</string>
+    <string name="clear">Clear</string>
+    <string name="number">number</string>
+    <string name="ka">KA</string>
+    <string name="en">EN</string>
+    <string name="range_error">შეიყვანეთ რიცხვი 1-დან 1000-მდე</string>
+    <string name= "empty_error">გთხოვთ შეიყვანოთ რიცხვი</string>"
+    <string name="integer_error">შეიყვანეთ მხოლოდ მთელი რიცხვი</string>
+
+</resources>
