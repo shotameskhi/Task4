@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">homeWork_7</string>
+    <string name="guess_number">გამოიცანი რიცხვი</string>
+    <string name="subheading">აირჩიეთ რიცხვი 1-დან 10-მდე</string>
+    <string name="attempt">დარჩა 7 მცდელობა</string>
+    <string name="restart">Restart</string>
+    <string name="resume">Resume</string>
+    <string name="check">Check</string>
+    <string name="win_message">გილოცავთ თქვენ გაიმარჯვეთ!</string>
+    <string name="history">პასუხების ისტორია</string>
+    <string name="enter_number">შეიყვანეთ რიცხვი</string>
+    <string name="invalid_range">მნიშვნელობა უნდა იყოს მთელი რიცხვი 1-დან 100-ის ჩათვლით</string>
+    <string name="already_tried">ეს რიცხვი უკვე სცადე</string>
+    <string name="attempts_remaining">დარჩა %d მცდელობა</string>
+    <string name="try_larger">სცადეთ უფრო დიდი რიცხვი</string>
+    <string name="try_smaller">სცადეთ უფრო პატარა რიცხვი</string>
+    <string name="win_message_format">გილოცავთ თქვენ გაიმარჯვეთ! სწორი რიცხვი იყო %d. გამოყენებული მცდელობები: %d</string>
+    <string name="lose_message_format">თქვენ დამარცხდით! სწორი რიცხვი იყო %d. გამოყენებული მცდელობები: %d</string>
+    <string name="game_paused">თამაში დაპაუზებულია</string>
+</resources>

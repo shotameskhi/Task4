@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp"
+    tools:context=".GameActivity">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:id="@+id/gameLinearLayout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:paddingHorizontal="8dp"
+        android:paddingTop="32dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/titleTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/guess_number"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/gameLinearLayout" />
+
+    <TextView
+        android:id="@+id/title_2textView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/subheading"
+        android:textSize="16sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="@+id/titleTextView"
+        app:layout_constraintStart_toStartOf="@+id/titleTextView"
+        app:layout_constraintTop_toBottomOf="@+id/titleTextView" />
+
+    <TextView
+        android:id="@+id/attemptTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:gravity="center"
+        android:text="@string/attempt"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/title_2textView"
+        app:layout_constraintStart_toStartOf="@+id/title_2textView"
+        app:layout_constraintTop_toBottomOf="@+id/title_2textView" />
+
+    <LinearLayout
+        android:id="@+id/progressLinearLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="start"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="@+id/attemptTextView"
+        app:layout_constraintStart_toStartOf="@+id/attemptTextView"
+        app:layout_constraintTop_toBottomOf="@+id/attemptTextView">
+
+        <View
+            android:id="@+id/bar1"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar2"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar3"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar4"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar5"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar6"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+
+        <View
+            android:id="@+id/bar7"
+            android:layout_width="48dp"
+            android:layout_height="16dp"
+            android:layout_margin="2dp"
+            android:background="#009688" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/numberEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:background="@drawable/shape"
+        android:gravity="center"
+        android:hint="შეიყვანეთ რიცხვი"
+        android:inputType="number"
+        android:minHeight="48dp"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@+id/progressLinearLayout"
+        app:layout_constraintStart_toStartOf="@+id/progressLinearLayout"
+        app:layout_constraintTop_toBottomOf="@+id/progressLinearLayout" />
+
+    <Button
+        android:id="@+id/checkButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Check"
+        android:textSize="32sp"
+        app:layout_constraintEnd_toEndOf="@+id/numberEditText"
+        app:layout_constraintStart_toStartOf="@+id/numberEditText"
+        app:layout_constraintTop_toBottomOf="@+id/numberEditText" />
+
+    <FrameLayout
+        android:id="@+id/gameFrameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="8dp"
+        app:layout_constraintTop_toBottomOf="@+id/checkButton"
+        tools:layout_editor_absoluteX="8dp">
+
+        <TextView
+            android:id="@+id/answerTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:text="სცადე უფრო პატარა რიცხვი"
+            android:textSize="16sp" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/historyTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:text="@string/history"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@+id/gameFrameLayout"
+        app:layout_constraintStart_toStartOf="@+id/gameFrameLayout"
+        app:layout_constraintTop_toBottomOf="@+id/gameFrameLayout" />
+
+    <LinearLayout
+        android:id="@+id/historyLinearLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="@+id/historyTextView"
+        app:layout_constraintStart_toStartOf="@+id/historyTextView"
+        app:layout_constraintTop_toBottomOf="@+id/historyTextView" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
