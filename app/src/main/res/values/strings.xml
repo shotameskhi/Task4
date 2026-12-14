@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">homeWork_8</string>
+    <string name="name">სახელი</string>
+    <string name="lastname">გვარი</string>
+    <string name="email">ელექტრონულილ ფოსტა</string>
+    <string name="age">ასაკი</string>
+    <string name="save">save</string>
+    <string name="cancel">Cancel</string>
+    <string name="users">მომხმარებლები</string>
+    <string name="active">აქტიური</string>
+    <string name="changed">შეცვლილი</string>
+    <string name="delete">წაშლილი</string>
+    <string name="search">Search</string>
+    <string name="edit_user">Edit User</string>
+    <string name="delete_user">Delete User</string>
+    <string name="add_user">Add User</string>
+    <string name="edit_title">მონაცემების შეცვლა</string>
+    <string name="add_title">მონაცემების დამატება</string>
+    <string name="full_name_format">%1$s %2$s</string>
+    <string name="age_format">%1$d წლის</string>
+    <string name="user_not_found">მომხმარებელი ვერ მოიძებნა</string>
+    <string name="fill_all_fields">ოთხივე ველი სავალდებულოა</string>
+    <string name="invalid_email_format">ელფოსტა არასწორად არის ფორმატირებული</string>
+    <string name="invalid_age_range">ასაკი უნდა იყოს 18-დან 100-ის ჩათვლით</string>
+    <string name="email_already_exists">ელფოსტა უკვე დაკავებულია</string>
+</resources>
