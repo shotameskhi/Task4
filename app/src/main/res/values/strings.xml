@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">homeWork_9</string>
+    <string name="price">Price</string>
+    <string name="south_america">South, America</string>
+
+    <string name="andes_mountain">Andes Mountain</string>
+    <string name="overview">Overview</string>
+    <string name="details">Details</string>
+    <string name="hours_8">8 hours</string>
+    <string name="rating_4_5">4.5</string>
+    <string name="mountain_description">This vast mountain range is renowned for its remarkable diversity in terms of topography and climate. It features towering peaks, active volcanoes, deep canyons, expansive plateaus, and lush valleys. The Andes are also home to</string>
+    <string name="book_now">Book Now</string>
+    <string name="temperature_16">16°C</string>
+    <string name="mountain_landscape_with_water_reflection">Mountain landscape with water reflection</string>
+    <string name="location_marker">Location marker</string>
+    <string name="clock_icon">Clock icon</string>
+    <string name="cloud_icon">Cloud icon</string>
+    <string name="star_icon">Star icon</string>
+    <string name="go_back">Go back</string>
+    <string name="archive">Archive</string>
+    <string name="send_icon">Send icon</string>
+    <string name="_230">$ 230</string>
+</resources>

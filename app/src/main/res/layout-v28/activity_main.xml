@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F8F4F4"
+    tools:context=".MainActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="48dp">
+
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivMountain"
+            android:layout_width="374dp"
+            android:layout_height="460dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="24dp"
+            android:alpha="1.0"
+            android:contentDescription="@string/mountain_landscape_with_water_reflection"
+            android:rotation="0"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mountain_photo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.App.RoundedImageView" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRectangle32"
+            android:layout_width="331dp"
+            android:layout_height="104dp"
+            android:layout_marginStart="49dp"
+            android:layout_marginTop="355dp"
+            app:cardCornerRadius="15dp"
+            app:cardBackgroundColor="#4D1D1D1D"
+            app:cardElevation="9dp"
+            app:strokeWidth="0dp"
+            android:alpha="1.0"
+            android:rotation="0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+
+                <TextView
+                    android:id="@+id/tvAndesMountain"
+                    android:layout_width="190dp"
+                    android:layout_height="29dp"
+                    android:layout_marginStart="15dp"
+                    android:layout_marginTop="18dp"
+                    android:text="@string/andes_mountain"
+                    android:textColor="#FFFFFF"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:includeFontPadding="false"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <TextView
+                    android:id="@+id/tvPrice"
+                    android:layout_width="37dp"
+                    android:layout_height="19dp"
+                    android:layout_marginStart="272dp"
+                    android:layout_marginTop="26dp"
+                    android:text="@string/price"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <ImageView
+                    android:id="@+id/ivMarker"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginTop="64dp"
+                    android:src="@drawable/fi_rr_marker"
+                    android:scaleType="centerInside"
+                    android:alpha="1.0"
+                    android:rotation="0"
+                    android:contentDescription="@string/location_marker"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+
+                <TextView
+                    android:id="@+id/tvLocationText"
+                    android:layout_width="122dp"
+                    android:layout_height="21dp"
+                    android:layout_marginStart="42dp"
+                    android:layout_marginTop="65dp"
+                    android:text="@string/south_america"
+                    android:textColor="#CAC8C8"
+                    android:textSize="18sp"
+                    android:textStyle="normal"
+                    android:includeFontPadding="false"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvAmount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="30dp"
+                    android:layout_marginStart="240dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="@string/_230"
+                    android:textColor="#CAC8C8"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@+id/tvLocationText"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="@+id/tvLocationText" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <TextView
+            android:id="@+id/tvOverview"
+            android:layout_width="102dp"
+            android:layout_height="27dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="528dp"
+            android:text="@string/overview"
+            android:textColor="@color/black"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvDetails"
+            android:layout_width="54dp"
+            android:layout_height="19dp"
+            android:layout_marginStart="162dp"
+            android:layout_marginTop="536dp"
+            android:text="@string/details"
+            android:textColor="#CAC8C8"
+            android:textSize="14sp"
+
+            android:gravity="center"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@+id/ivClock"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:layout_marginStart="37dp"
+            android:layout_marginTop="596dp"
+            android:src="@drawable/ic_clock"
+            android:scaleType="centerInside"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:contentDescription="@string/clock_icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvHours"
+            android:layout_width="61dp"
+            android:layout_height="21dp"
+            android:layout_marginStart="68dp"
+            android:layout_marginTop="593dp"
+            android:text="@string/hours_8"
+            android:textColor="#7E7E7E"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@+id/ivCloud"
+            android:layout_width="18dp"
+            android:layout_height="14.79dp"
+            android:layout_marginStart="200dp"
+            android:layout_marginTop="597dp"
+            android:src="@drawable/ic_cloud"
+            android:scaleType="centerInside"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:contentDescription="@string/cloud_icon"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvTemperature"
+            android:layout_width="wrap_content"
+            android:layout_height="21dp"
+            android:layout_marginStart="226dp"
+            android:layout_marginTop="593dp"
+            android:text="@string/temperature_16"
+            android:textColor="#7E7E7E"
+            android:textSize="18sp"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@+id/ivRightVector"
+            android:layout_width="12dp"
+            android:layout_height="11dp"
+            android:layout_marginStart="341dp"
+            android:layout_marginTop="596dp"
+            android:alpha="1.0"
+            android:contentDescription="@string/star_icon"
+            android:rotation="0"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_star"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <TextView
+            android:id="@+id/tvRating"
+            android:layout_width="26dp"
+            android:layout_height="21dp"
+            android:layout_marginStart="372dp"
+            android:layout_marginTop="593dp"
+            android:text="@string/rating_4_5"
+            android:textColor="#7E7E7E"
+            android:textSize="18sp"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <ImageView
+            android:id="@+id/viewEclipse9"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:layout_marginStart="49dp"
+            android:layout_marginTop="46dp"
+            android:background="@drawable/ellipse_background"
+            android:src="@drawable/ic_arrow_back"
+            android:scaleType="center"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:elevation="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:contentDescription="@string/go_back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+
+        <FrameLayout
+            android:id="@+id/viewEclipse10"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:minWidth="48dp"
+            android:minHeight="48dp"
+            android:layout_marginStart="339dp"
+            android:layout_marginTop="46dp"
+            android:background="@drawable/ellipse_background"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:elevation="10dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="10dp"
+                android:src="@drawable/ic_archive"
+                android:scaleType="centerInside"
+                android:alpha="1.0"
+                android:rotation="0"
+                android:contentDescription="@string/archive" />
+
+        </FrameLayout>
+
+
+
+
+
+        <!-- Section 2: Description -->
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="374dp"
+            android:layout_height="135dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="655dp"
+            android:text="@string/mountain_description"
+            android:textColor="#A5A5A5"
+            android:textSize="18sp"
+            android:lineHeight="27sp"
+            android:alpha="1.0"
+            android:rotation="0"
+            android:includeFontPadding="false"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Rectangle 77 (width: 373, height: 66, top: 810, left: 28) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRectangle77"
+            android:layout_width="373dp"
+            android:layout_height="66dp"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="810dp"
+            app:cardCornerRadius="20dp"
+            app:cardBackgroundColor="#1B1B1B"
+            app:cardElevation="13dp"
+            app:strokeWidth="0dp"
+            android:alpha="1.0"
+            android:rotation="0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <!-- Book Now Text (width: 92, height: 23, top: 832, left: 146) -->
+                <TextView
+                    android:id="@+id/tvBookNow"
+                    android:layout_width="92dp"
+                    android:layout_height="23dp"
+                    android:layout_marginStart="118dp"
+                    android:layout_marginTop="22dp"
+                    android:text="@string/book_now"
+                    android:textColor="#FFFFFF"
+                    android:textSize="20sp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Send Icon (width: 23, height: 23, top: 831, left: 258) -->
+                <ImageView
+                    android:id="@+id/ivSend"
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:layout_marginStart="230dp"
+                    android:layout_marginTop="21dp"
+                    android:src="@drawable/ic_send"
+                    android:scaleType="centerInside"
+                    android:contentDescription="@string/send_icon"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</ScrollView>
