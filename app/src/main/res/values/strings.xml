@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">homeWork_10</string>
+    <string name="movies_title">ფილმები</string>
+    <string name="movies_subtitle">აირჩიეთ სასურველი ფილმი</string>
+    <string name="empty_movies_title">ფილმები</string>
+    <string name="empty_movies_list">ფილმები ვერ მოიძებნა</string>
+    <string name="empty_list_icon_desc">ცარიელი სიის იკონკა</string>
+    <string name="poster">ფილმის პოსტერი</string>
+    <string name="back">უკან</string>
+    <string name="movie_details_header">ფილმის დეტალები</string>
+    <string name="movie_rating_format">რეიტინგი: %s</string>
+    <string name="movie_rating_simple_format">რეიტინგი %s</string>
+    <string name="movie_genre_and_year_format">%1$s  •  %2$d</string>
+    <string name="movie_genre_format">ჟანრი: %s</string>
+    <string name="movie_year_format">წელი: %d</string>
+    <string name="movie_duration_format">ხანგრძლივობა: %d წუთი</string>
+    <string name="movie_director_format">რეჟისორი: %s</string>
+    <string name="movie_age_rating_format">ასაკობრივი კატეგორია: %s</string>
+    <string name="toggle_empty_list">ცარიელი სია</string>
+    <string name="toggle_filled_list">შევსებული სია</string>
+</resources>
