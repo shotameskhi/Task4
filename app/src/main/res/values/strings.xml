@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">homeWork_11</string>
+    <string name="task_category_time">%1$s • %2$s</string>
+    <string name="pending_tasks_count">შეასასრულებელი: %d</string>
+    <string name="empty_tasks_message">დავალებები არ არის\nდაამატეთ თქვენი პირველი დავალება</string>
+    <string name="edit_task_title">დავალების რედაქტირება</string>
+    <string name="new_task_title">ახალი დავალება</string>
+    <string name="title_label">სათაური</string>
+    <string name="category_label">კატეგორია</string>
+    <string name="time_label">დრო</string>
+    <string name="priority_label">პრიორიტეტი</string>
+    <string name="save_changes">ცვლილების შენახვა</string>
+    <string name="cancel">გაუქმება</string>
+    <string name="delete_task_title">დავალების წაშლა</string>
+    <string name="delete_task_message">ნამდვილად გსურთ ამ დავალების წაშლა?</string>
+    <string name="delete">წაშლა</string>
+    <string name="hint_title">სათაური</string>
+    <string name="hint_category">სამუშაო</string>
+    <string name="hint_time">12:00</string>
+    <string name="add_task">დავალების დამატება</string>
+    <string name="add_first_task">დავალებები არ არის\nდაამატეთ თქვენი პირველი დავალება</string>
+    <string name="to_be_performed">შესასრულებელი: 0</string>
+    <string name="plans">დღის გეგმები</string>
+    <string name="delet">წაშლა</string>
+    <string name="edit">რედაქტირება</string>
+</resources>
