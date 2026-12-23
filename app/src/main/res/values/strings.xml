@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">shemajamebeli_2</string>
+    <string name="new_user">ახალი მომხმარებელი</string>
+    <string name="name">სახელი</string>
+    <string name="lastname">გვარი</string>
+    <string name="birtday">დაბადების თარიღი</string>
+    <string name="address">მისამართი</string>
+</resources>
