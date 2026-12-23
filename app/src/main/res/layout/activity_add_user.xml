@@ -34,9 +34,10 @@
                 android:id="@+id/editTextId"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="ID (მთელი რიცხვი)"
+                android:hint="@string/id_hint"
                 android:layout_marginBottom="16dp"
-                android:inputType="number" />
+                android:inputType="number"
+                android:autofillHints="personId" />
 
             <EditText
                 android:id="@+id/editTextFirstName"
@@ -44,7 +45,8 @@
                 android:layout_height="wrap_content"
                 android:hint="@string/name"
                 android:layout_marginBottom="16dp"
-                android:inputType="textPersonName" />
+                android:inputType="textPersonName"
+                android:autofillHints="personGivenName" />
 
             <EditText
                 android:id="@+id/editTextLastName"
@@ -52,15 +54,17 @@
                 android:layout_height="wrap_content"
                 android:hint="@string/lastname"
                 android:layout_marginBottom="16dp"
-                android:inputType="textPersonName" />
+                android:inputType="textPersonName"
+                android:autofillHints="personFamilyName" />
 
             <EditText
                 android:id="@+id/editTextBirthday"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="დაბადების თარიღი (timestamp მილიწამებში)"
+                android:hint="@string/birthday_hint"
                 android:layout_marginBottom="16dp"
-                android:inputType="number" />
+                android:inputType="number"
+                android:autofillHints="birthDate" />
 
             <EditText
                 android:id="@+id/editTextAddress"
@@ -68,21 +72,23 @@
                 android:layout_height="wrap_content"
                 android:hint="@string/address"
                 android:layout_marginBottom="16dp"
-                android:inputType="textPostalAddress" />
+                android:inputType="textPostalAddress"
+                android:autofillHints="postalAddress" />
 
             <EditText
                 android:id="@+id/editTextEmail"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="იმეილი (არასავალდებულო)"
+                android:hint="@string/email_optional"
                 android:layout_marginBottom="16dp"
-                android:inputType="textEmailAddress" />
+                android:inputType="textEmailAddress"
+                android:autofillHints="emailAddress" />
 
             <Button
                 android:id="@+id/addButton"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="დამატება"
+                android:text="@string/add_user"
                 android:layout_marginTop="16dp" />
 
         </LinearLayout>

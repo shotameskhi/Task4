@@ -23,9 +23,11 @@ class SearchActivity : AppCompatActivity() {
     private lateinit var addUserButton: Button
 
     private val userList = mutableListOf(
-        User(1, "გიორგი", "ბერიძე", 1724673600000L, "თბილისი, რუსთაველის 10", "giorgi@gmail.com", "პროგრამისტი"),
-        User(2, "ნინო", "დოლიძე", 1700000000000L, "ქუთაისი, ჭავჭავაძის 5", "nino@gmail.com", "დიზაინერი"),
-        User(3, "ლევანი", "გელაშვილი", 1650000000000L, "ბათუმი, აღმაშენებლის 12", "levani@gmail.com", "მენეჯერი")
+        User(1, "გრიშა", "ონიანი", 1724647601641L, "სტალინის სახლმუზეუმი", "grisha@mail.ru", null),
+        User(2, "Jemal", "Kakauridze", 1714647601641L, "თბილისი, ლილოს მიტოვებული ქარხანა", "jemal@gmail.com", null),
+        User(3, "Omger", "Kakauridze", 1724647701641L, "თბილისი, ასათიანი 18", "omger@gmail.com", null),
+        User(32, "ბორის", "გარუჩავა", 1714947701641L, "თბილისი, იაშვილი 14", "", null),
+        User(34, "აბთო", "სიხარულიძე", 1711947701641L, "ფოთი", "tebzi@gmail.com", null)
     )
 
     private val dateFormat = SimpleDateFormat("dd MMM yyyy", Locale.ENGLISH)
@@ -87,9 +89,9 @@ class SearchActivity : AppCompatActivity() {
         val matchedUser = userList.firstOrNull { user ->
             val idStr = user.id.toString()
             val firstName = user.firstName.lowercase(Locale.ROOT)
-            val lastname = user.lastname.lowercase(Locale.ROOT)
-            val fullName1 = "$firstName $lastname"
-            val fullName2 = "$lastname $firstName"
+            val lastName = user.lastName.lowercase(Locale.ROOT)
+            val fullName1 = "$firstName $lastName"
+            val fullName2 = "$lastName $firstName"
             val birthdayStr = dateFormat.format(Date(user.birthday)).lowercase(Locale.ROOT)
             val address = user.address.lowercase(Locale.ROOT)
             val email = user.email.lowercase(Locale.ROOT)
@@ -97,7 +99,7 @@ class SearchActivity : AppCompatActivity() {
 
             idStr.contains(lowerQuery) ||
                     firstName.contains(lowerQuery) ||
-                    lastname.contains(lowerQuery) ||
+                    lastName.contains(lowerQuery) ||
                     fullName1.contains(lowerQuery) ||
                     fullName2.contains(lowerQuery) ||
                     birthdayStr.contains(lowerQuery) ||
@@ -110,7 +112,7 @@ class SearchActivity : AppCompatActivity() {
             val formattedBirthday = dateFormat.format(Date(matchedUser.birthday))
             val details = "ID: ${matchedUser.id}\n" +
                     "სახელი: ${matchedUser.firstName}\n" +
-                    "გვარი: ${matchedUser.lastname}\n" +
+                    "გვარი: ${matchedUser.lastName}\n" +
                     "დაბადების თარიღი: $formattedBirthday\n" +
                     "მისამართი: ${matchedUser.address}\n" +
                     "იმეილი: ${matchedUser.email}\n" +

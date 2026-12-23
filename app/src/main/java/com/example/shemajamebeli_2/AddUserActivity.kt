@@ -95,7 +95,7 @@ class AddUserActivity : AppCompatActivity() {
             val newUser = User(
                 id = id,
                 firstName = firstName,
-                lastname = lastName,
+                lastName = lastName,
                 birthday = birthday,
                 address = address,
                 email = email,

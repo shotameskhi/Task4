@@ -5,4 +5,11 @@
     <string name="lastname">გვარი</string>
     <string name="birtday">დაბადების თარიღი</string>
     <string name="address">მისამართი</string>
+    <string name="add_user">დამატება</string>
+    <string name="email_optional">იმეილი (არასავალდებულო)</string>
+    <string name="birthday_hint">დაბადების თარიღი (timestamp მილიწამებში)</string>
+    <string name="search_hint">შეიყვანეთ საძიებო სიტყვა</string>
+    <string name="id_hint">ID (მთელი რიცხვი)</string>
+    <string name="email_hint">იმეილი</string>
+    <string name="desc_hint">აღწერა</string>
 </resources>
